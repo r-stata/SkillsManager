@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh_CN</string>
+    <key>CFBundleExecutable</key>
+    <string>SkillsManager</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon.icns</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.ac.skillsmanager</string>
+    <key>CFBundleName</key>
+    <string>Skills Manager</string>
+    <key>CFBundleDisplayName</key>
+    <string>Skills Manager</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleGetInfoString</key>
+    <string>Skills Manager 1.0.0, by 微信公众号 RStata</string>
+    <key>CFBundleDeveloperName</key>
+    <string>微信公众号 RStata</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>Developer: 微信公众号 RStata</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>需要访问你指定的 Skill 备份目录，以便展示技能并在检查更新时复制替换。</string>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>需要访问你指定的 Skill 目录，以便展示技能并在检查更新时复制替换。</string>
+</dict>
+</plist>
